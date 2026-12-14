@@ -137,7 +137,7 @@ RK3588 Improvements (pending)
 
  * NPU: Support standalone DPU/PPU tasks and pipelined workloads: [PATCHv1](https://lore.kernel.org/linux-kernel/20260217-accel-rocket-clean-base-v1-0-d72354325a25@r-sc.ca/)
  * NPU: DVFS support: [PATCHv2](https://lore.kernel.org/linux-rockchip/20260922080114.44662-1-royalnet026@gmail.com/)
- * V4L2 stateless codec tracepoint support: [PATCHv1](https://lore.kernel.org/linux-rockchip/20260212162328.192217-1-detlev.casanova@collabora.com/)
+ * V4L2 stateless codec tracepoint support: [PATCHv6](https://lore.kernel.org/linux-rockchip/20261211-v4l2-add-ftrace-v6-0-6204ba8e0db8@collabora.com/)
  * USBDP PHY fixes for DisplayPort usage - part 4: [PATCHv17](https://lore.kernel.org/linux-phy/20261114-b4-rockchip-usbdp-cleanup-part3-v17-0-1af5f566408e@collabora.com/)
  * I2C SCL Debounce support: [PATCHv3](https://lore.kernel.org/linux-rockchip/20260402141927.7216-1-linux.amoon@gmail.com/)
  * VDPU381 multi-core support for H.264/H.265: [PATCHv3](https://lore.kernel.org/linux-media/20261211-rkvdec-multicore-v3-0-4046795546a1@collabora.com/)
